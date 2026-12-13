@@ -1,0 +1,1 @@
+No. You can sign off on “Playback passed on 90% of short clips last week (18/20) and 80% of feature films today (16/20), a gap of 10 percentage points.” Both the content type and the test date changed, so the results don’t establish that the player regressed. To check for a regression, test both player versions on the same titles under the same conditions.

@@ -1,0 +1,6 @@
+Doubling glazing speed adds 420 more pieces to the kiln queue over two weeks. The kiln still fires 336 pieces in seven full firings.
+
+- At 30 pieces a day, the studio glazes 420 and the queue grows by 84.
+- At 60 pieces a day, it glazes 840 and the queue grows by 504.
+
+The kiln is the bottleneck. To shrink the queue, the studio must fire more pieces than it glazes.

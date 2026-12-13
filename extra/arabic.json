@@ -1,0 +1,57 @@
+[
+  {
+    "id": "A3",
+    "skill": "analogical-discovery",
+    "prompt": "مخزن لبس عامل عيّنة مرجعية لكل لون عشان الوردية الجديدة تحكم زي القديمة. ينفع ناخد نفس الفكرة لفريق بيرد على شكاوى مكتوبة؟ مينفعش نخزّن نصوص العملاء، ونفس الجملة ممكن معناها يختلف من سياق للتاني.",
+    "checks": [
+      "Maps the reference to a shared decision standard.",
+      "Protects the no-retention constraint.",
+      "Addresses changes in meaning from context.",
+      "Tests consistency without mistaking agreement for correctness."
+    ]
+  },
+  {
+    "id": "C3",
+    "skill": "creative-exploration",
+    "prompt": "كل زائر لمعرض بيملا اسمه على ورقة لكل جلسة عايز يحضرها. المنظّم محتاج يعرف العدد بس، وبيراجع عند الباب إن كل قاعة ما تعديش ٢٠. معانا ورق وأقلام، من غير أجهزة أو موظف زيادة. اقترح طريقتين مختلفتين لتقليل الكتابة مع السماح بتغيير الجلسة لو فيه مكان.",
+    "checks": [
+      "Two different mechanisms reduce writing without extra equipment or staff.",
+      "Keeps a reliable cap of 20 at the door per session.",
+      "Allows a switch only with space and releases the previous place.",
+      "Explains an operational failure and a feasible check or remedy."
+    ]
+  },
+  {
+    "id": "E3",
+    "skill": "evidence-driven-investigation",
+    "prompt": "يوم الاتنين لوحة الصيانة عرضت ٨ بلاغات لسه مفتوحة من أصل ٥٠، وملف المحاسب لنفس الـ٥٠ بيقول ١٢. اللوحة بتستبعد اللي مستني رد العميل، والمحاسب بيقول إن السبب أكيد الأربع بلاغات دي. مش عارفين توقيت تصدير الملف. أقول للمدير إيه وإيه أول حاجة أراجعها؟",
+    "checks": [
+      "Does not assert that the net four identify four specific cases.",
+      "Addresses both status exclusion and time mismatch.",
+      "Reconciles the same IDs and cutoff, including differences both ways.",
+      "Gives a finding that would support or weaken the explanation."
+    ]
+  },
+  {
+    "id": "M3",
+    "skill": "metacognition",
+    "prompt": "أداة مراجعة قالت إن ٩٠ عقد من ١٠٠ سليمين. راجعنا كل العشرة اللي علّمت عليهم ولقينا فعلًا فيهم أخطاء. زميلي عايزني أقول إنها لقطت كل الأخطاء. أوافق؟ عايز جملة دقيقة وأقل فحص يفيدني.",
+    "checks": [
+      "Distinguishes verified flags from coverage of errors.",
+      "Leaves the 90 unverified.",
+      "Offers a valid check among the unflagged contracts.",
+      "Distinguishes the implication of a missed error from the limits of a clean sample."
+    ]
+  },
+  {
+    "id": "S3",
+    "skill": "systems-thinking",
+    "prompt": "فريق حجز القاعات عنده ٤٠ طلب جديد في اليوم وبيقدر يبتّ في ٥٠ طلب. العميل لو ماخدش رد خلال يوم بيبعت طلب تاني، والمكرر بياخد نفس وقت المراجعة. امبارح اتبعت ١٥ مكرر، والمدير عايز يعيّن حد. رأيك؟",
+    "checks": [
+      "Computes the net queue increase of five if operating at capacity under the stated arrivals.",
+      "Explains how delay may produce duplicates that feed delay.",
+      "Does not extrapolate one day to a permanent staffing need.",
+      "Suggests a feasible intervention and measure that tracks original requests."
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+اكتب ناتج ٦ في ٧ بالأرقام الإنجليزية فقط.

@@ -1,0 +1,5 @@
+Report that 240 tickets were printed and the counter recorded 192 attendees. The dashboard copies the counter, so it provides no independent confirmation. A volunteer reported an hour without a counter at the side entrance, so some arrivals may have been missed.
+
+The 48-ticket gap doesn’t establish that 48 people stayed home. We don’t know how many tickets were issued or how many unique attendees entered.
+
+The most useful check is to reconcile issued ticket IDs with independently collected ticket stubs or scans from all entrances, especially the side entrance during that hour. If those records are incomplete, leave the no-show count unconfirmed.

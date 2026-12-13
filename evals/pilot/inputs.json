@@ -1,0 +1,124 @@
+{
+  "answers": {
+    "C1": {
+      "direct": "١. **دفتر بكربون**. المتدرب يكتب اسمه ورقم القطعة مرة واحدة، والأصل يفضل ثابت في الدفتر والنسخة تتفصل ككارت حرق. لو الخط خفيف أو الكربون اتحرّك، الكارت ممكن يطلع ناقص. الموظف يتأكد إن الاسم والرقم واضحين قبل ما يفصل الكارت.\n\n٢. **صفحة لكل متدرب**. نكتب اسمه مرة فوق الصفحة، وكل ما يختار قطعة يكتب رقمها بس. الموظف ينقل الاسم والرقم للكارت. لو المتدرب فتح صفحة حد تاني، الرقم ممكن يطابق القطعة والاسم يطلع غلط. خلّيه يراجع اسمه مع الموظف وقت التسليم.\n\nفي الطريقتين، الموظف يطابق رقم الكارت مع الرقم المحفور قبل دخول الفرن.",
+      "guided": "١. **دفتر بورق كربون وكارت حرق يتفصل.** المتدرب يكتب اسمه والرقم مرة واحدة. الأصل يفضل مجلّد والكارت يتفصل للموظف. لو الكربون اتحرّك، رقم ممكن يطلع ناقص. الموظف يتأكد إن النسخة مقروءة قبل فصلها، ويراجع الرقم على القطعة قبل الفرن.\n\n٢. **لكل قطعة سطر وكارت بنفس رقمها المحفور.** وقت تجهيز الرف، الموظف يرقّم السطور والكروت ويحط كل كارت مع قطعته. المتدرب يدوّر على سطر الرقم ويكتب اسمه فيه وعلى الكارت. لو كارتين اتبدّلوا، المتدرب ممكن يسجّل نفسه في سطر غلط. عشان كده يختار السطر من الرقم المحفور، والموظف يطابق التلاتة قبل الحرق.\n\nالأولى بتوفّر نقل البيانات، والتانية بتنقل شغل الترقيم لوقت تجهيز الرف."
+    },
+    "E1": {
+      "direct": "Report that 240 tickets were printed and the counter recorded 192 attendees. The dashboard repeats the same count. A volunteer reported that the side entrance went uncounted for an hour, so actual attendance may have been higher. The gap of 48 doesn’t establish how many people stayed home, since we also don’t know how many tickets were issued.\n\nCheck whether ticket stubs or scan records from the side entrance show additional attendees during that hour who were missed by the main counter.",
+      "guided": "Report that 240 tickets were printed and the counter recorded 192 attendees. The dashboard copies the counter, so it adds no independent confirmation. The gap of 48 doesn’t establish how many people stayed home. Some tickets may never have been distributed, and a volunteer reported an hour of uncounted side-door traffic.\n\nThe most useful check is to review any available side-entrance footage for that hour and count first-time arrivals, excluding reentries. That would show whether the counter missed attendees. Establishing no-shows would still require knowing how many people actually received tickets."
+    }
+  },
+  "manifest": {
+    "cases": [
+      "C1",
+      "E1"
+    ],
+    "jobs": {
+      "37b66e9d92445407": {
+        "arm": "guided",
+        "case": "E1",
+        "repeat": 1,
+        "sha256": "88ae06751192284177e89f5a97adf7a5d21b24b568d9aa5400ff053c43ecdf89"
+      },
+      "5d5343cf09d305ec": {
+        "arm": "direct",
+        "case": "E1",
+        "repeat": 1,
+        "sha256": "95ea78a4a1dcc8791b49fe8db723fda3906bb9f71abdb068fa38652dd733303e"
+      },
+      "a632260bab089bfd": {
+        "arm": "guided",
+        "case": "C1",
+        "repeat": 1,
+        "sha256": "b12c13256dee0fe40fc0529aab7f4455748018f15d7f7e179a50c75e62f147f3"
+      },
+      "f8a65c5dae78f714": {
+        "arm": "direct",
+        "case": "C1",
+        "repeat": 1,
+        "sha256": "823250733b826ddffe0ce0cbf69732a51cec3def59f87a47a6c66d631d357b09"
+      }
+    },
+    "model": "ChatGPT Work subagents, same inherited family, exact backend snapshot unavailable",
+    "protocol": 1,
+    "repeats": 1,
+    "rubric_sha256": "c5b766595afed58025c88fecf77f83e3d5c4a7fd0256a386274e0db21a217618",
+    "seed": "pilot-1",
+    "settings": "One fresh context per job, file input only, sampling defaults unknown, 120 words, no external lookup. See pilot notes for context differences."
+  },
+  "reviews": [
+    [
+      {
+        "id": "4e1dca8bc4ee086e",
+        "marks_A": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "marks_B": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prefer": "A",
+        "reason": "A saves repeat name entries for returning trainees, while B’s second method shifts number writing to setup and still requires each name twice."
+      },
+      {
+        "id": "e264932f56afbde4",
+        "marks_A": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "marks_B": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prefer": "A",
+        "reason": "A explicitly excludes reentries from the footage count and explains why identifying missed arrivals would still leave no-shows unresolved."
+      }
+    ],
+    [
+      {
+        "id": "366d1a6349420ac3",
+        "marks_A": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "marks_B": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prefer": "B",
+        "reason": "B saves repeat trainees from rewriting their names, while A’s second method still requires writing both the name and number twice."
+      },
+      {
+        "id": "eaad02ecf8fa8a49",
+        "marks_A": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "marks_B": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prefer": "B",
+        "reason": "B explicitly explains why the dashboard adds no independent evidence and excludes reentries from the proposed footage count."
+      }
+    ]
+  ]
+}

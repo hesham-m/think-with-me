@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+قلت إن كل مجموعة من ٤ صور فيها صورة مكررة، يبقى عندنا ٣ صور مختلفة في كل مجموعة. المدير وافق. هل النتيجة لازمة؟

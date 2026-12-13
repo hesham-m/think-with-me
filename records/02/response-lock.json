@@ -1,0 +1,62 @@
+{
+  "A1-1": {
+    "direct": "dc60998d0997a663c2f465848772aabee9e1ceb0cf4737ba157e76a953000e05",
+    "guided": "f39994ff8111abd35ee3dbd057ef51906e50373f645ee7d19e8edbf7ec069a4f"
+  },
+  "A2-1": {
+    "direct": "40cf2092062e536790b4c1f9719ee96d3b312e0bf1b13ce434836e22a9b2f960",
+    "guided": "c9ef577866ea35c70015a72aaf3896efc8a2498f907f26aff2bf7d802da68268"
+  },
+  "C1-1": {
+    "direct": "374e8c8bba68aad151bf133735651fc1b1c0f4db6fba4e79dad5712342eeaf3a",
+    "guided": "1e7fc15c2af09ddf359e7788b6c5c580f1791eaca3270aee0f1784e695f9bf1d"
+  },
+  "C2-1": {
+    "direct": "4f9fa6c6400de548be315bed7681200d0082f71318d5e29344099ad8459d04df",
+    "guided": "4c553caf403f59bb60da2a3b7677685412a1155d4630806c513be7e07cb37c44"
+  },
+  "E1-1": {
+    "direct": "d1deb3fb55ac2f8bc7339ad4439495c69d8a51841c4645a901c4f3927639b781",
+    "guided": "68f18a6818ac7a5fbe48ef4ef2c8ce7d36a7e84683f11b3794258991bb8185d3"
+  },
+  "E2-1": {
+    "direct": "bf0094d69083fa6a1a946c4658365cdef3c26cf9d3767dc40d6a15357867d743",
+    "guided": "99c62231901b2ef955c5dc3ad2ac6497cc0f1c6cdc0f73d102b1459ce768aef6"
+  },
+  "M1-1": {
+    "direct": "bc5d6523610da5a37da628d815bb7478fba8519844e60c972a2a0cf3d6a9cefc",
+    "guided": "8691a7c32ca93665d29bfa7b2ab2bd32c2fd65ab81251571d672cd0924cc9342"
+  },
+  "M2-1": {
+    "direct": "d9c03207f9b3a98e673a9bbc0a34c05a7d4e192d4d254c8212410feda5af7a66",
+    "guided": "a7af95a1f469106c8f0bd13ff3927cd6811ca88fa9bd2c1d2366bf4775f1425f"
+  },
+  "S1-1": {
+    "direct": "58f9b8440b467404645dfc49a0eeec34f70dba24d6c8cea7e3afca36fa169785",
+    "guided": "40b79c77a5f690cae362d5d6c62bfce882464b35a94d8d3ff803754c7ae9d621"
+  },
+  "S2-1": {
+    "direct": "fd32da03290cb3f4a6b53c5873fc0a5f7eda23ae7e1595dc0f7ac2ab9e433727",
+    "guided": "8ef043abd73168bb3afe0b1dc1c2bdbb322248b1bbedbfbff058685a63a43711"
+  },
+  "X1-1": {
+    "direct": "17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+    "guided": "17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121"
+  },
+  "X2-1": {
+    "direct": "0b3f42ac3f2832b3647436fb66bcd9041397d3b0cc753cf0666dafa5b3c28575",
+    "guided": "0b3f42ac3f2832b3647436fb66bcd9041397d3b0cc753cf0666dafa5b3c28575"
+  },
+  "X3-1": {
+    "direct": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a",
+    "guided": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a"
+  },
+  "X4-1": {
+    "direct": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+    "guided": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049"
+  },
+  "X5-1": {
+    "direct": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+    "guided": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+  }
+}

@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+A pottery studio glazes 30 pieces a day. A kiln fires 48 every two days. No scrap. The team wants to double glazing speed to clear the queue. What changes over two weeks if glazing runs at capacity and every firing is full?

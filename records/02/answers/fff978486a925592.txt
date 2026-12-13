@@ -1,0 +1,6 @@
+Doubling glazing speed leaves finished output unchanged at 336 pieces in two weeks (7 full firings × 48).
+
+- At 30 pieces a day, the team glazes 420 pieces. The kiln queue grows by 84.
+- At 60 pieces a day, the team glazes 840 pieces. The kiln queue grows by 504.
+
+The team moves 420 more pieces from the glazing queue to the kiln queue. With the same arrivals, total unfinished work is unchanged between scenarios. Whether the glazing queue clears depends on its starting size and new arrivals.

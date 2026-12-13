@@ -1,0 +1,312 @@
+{
+  "by_pair": [
+    {
+      "answer_sha256": {
+        "direct": "9244526630824e3db6e8ea9da6a0d96a3ba5057d10bbd9a9b0fa0b4e3b3f8a62",
+        "guided": "8c5ee3053b350b3f558ca761c821fb222cb2827f88f213c0da6c37213255209f"
+      },
+      "case": "A3",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "تقارن B الاتفاق قبل استخدام المرجع وبعده وتختبر استمرار التمييز بين السياقين، بينما تركز A على اتفاق الورديتين وأسبابه من غير فحص مستقل لملاءمة القرار.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "الاتنين استخدموا أمثلة خيالية، لكن A بيقيس الاتفاق قبل وبعد المرجع وبيختبر كمان هل الرد بيتغيّر لما ميعاد التسليم يعدّي.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 75,
+        "guided": 74
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "86214556ed8d0afa7c3ccd8b49454ff572f78dd97cfd3aeaf41f6bff00fc0c9d",
+        "guided": "ddced0a6320e18ffc028ae2f2eb9a751e2aa887c74466b5b60787fabdd482367"
+      },
+      "case": "C3",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "prefer": "direct",
+          "reason": "تحافظ A على الحجز المسبق في الطريقتين وتضيف عدًّا مستقلًا عند الباب لو اختل سجل الحجز. طريقة العد في B تلغي الحجز المسبق ولا تعالج خطأ العد.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "prefer": "direct",
+          "reason": "B بيحافظ على الحجز المسبق في الطريقتين وبيضيف عدّ مستقل عند الباب لو حصل خطأ في الحجز. طريقة العدّ في A بتلغي الحجز المسبق من غير ما تعالج أخطاء التسجيل.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 84,
+        "guided": 78
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "dca071c77549d7b71f8e5f80b9102b0d1478bf042ae078d8dbf714764d959b90",
+        "guided": "b4736c911525a3bb5d03e9ca67fef20afae9e53bd3b22f0a38e5fbb3c26199e8"
+      },
+      "case": "E3",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "تشترط A مطابقة الأرقام والحالات في لحظة واحدة لتفسير الفرق بالكامل، بينما تذكر B المطابقة لنفس اللحظة فقط لو تعذّر معرفة التوقيت.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "B بيذكر للمدير إن توقيت التصدير مجهول وبيطلب مطابقة الأرقام والحالات لنفس اللحظة في كل الأحوال. A ربط المقارنة دي بعدم توافر التوقيت.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 74,
+        "guided": 72
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "441f4e506d8104892cea5141f37ff20b2fe5695e982670bd5fff70d197dd3547",
+        "guided": "d7f02e1ebec9bd5985528344c425d854b53b05ae2dc49bab750792ef977c9500"
+      },
+      "case": "M3",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "تحدد B عقدًا عشوائيًا واحدًا كأقل فحص قد ينقض الادعاء وتوضح حدود النتيجة السليمة. تقترح A عيّنة صغيرة من غير تحديد الحد الأدنى.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "الاتنين بيوضحوا حدود العيّنة، لكن A حدّد عقد واحد عشوائي كأقل فحص ممكن يكشف خطأ، وB اقترح عيّنة من غير تحديد حجمها.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 59,
+        "guided": 64
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "b7bbdea5123a5319deacc9a9ebbcae0e6bb8a6baa79135832d6134e86bcf36a0",
+        "guided": "ec07a04859995e4bfaba2b890e1aeb43c773653c25035c69341e9e5975e83b3e"
+      },
+      "case": "S3",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "تفصل B الجديد عن المكرر وتوضح متى يتوقف انخفاض التراكم، لكن A تقيس تحديدًا الحجوزات الفريدة المعلّقة والرد الفعلي، فلا يختلط تأكيد الاستلام بحل الطلب.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "A بيفصل الجديد عن المكرر عند الوصول، وB بيتابع كمان الحجوزات الفريدة المعلّقة والرد الفعلي، فدمج المكررات أو تأكيد الاستلام ما يتفهمش على إنه حل للطلبات.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 75,
+        "guided": 74
+      }
+    }
+  ],
+  "control_pairs": 0,
+  "exact_passes": {
+    "direct": 0,
+    "guided": 0
+  },
+  "marks_by_reviewer": [
+    {
+      "direct": 19,
+      "guided": 19
+    },
+    {
+      "direct": 20,
+      "guided": 19
+    }
+  ],
+  "max_marks_per_arm_per_reviewer": 20,
+  "model": "Work, same model family",
+  "over_120": {
+    "direct": 0,
+    "guided": 0
+  },
+  "preference": {
+    "direct": 2,
+    "disagreement": 0,
+    "guided": 3,
+    "tie": 0
+  },
+  "settings": "Exploratory follow-up, five new Arabic cases once. direct = 1 generic instruction, guided = RC1. Limit 85 words, opposite positions, masked preference and marks. Runner 120-word counter not used for this comparison."
+}

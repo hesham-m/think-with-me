@@ -1,0 +1,77 @@
+{
+  "cases": [
+    "A3",
+    "C3",
+    "E3",
+    "M3",
+    "S3"
+  ],
+  "jobs": {
+    "4810dc42cfca3ba7": {
+      "arm": "guided",
+      "case": "S3",
+      "repeat": 1,
+      "sha256": "47d885b911550485a1b246fb1bc60ea28ce759c4e29c86b95c622244da7ebea3"
+    },
+    "59a2e8e62d936b98": {
+      "arm": "direct",
+      "case": "C3",
+      "repeat": 1,
+      "sha256": "af11840f0b52ace36db20ea50feef2dbf07f97670870d221e1c4ba9201147012"
+    },
+    "7baaaead6ed82065": {
+      "arm": "guided",
+      "case": "E3",
+      "repeat": 1,
+      "sha256": "d38a57dc45c59e61abb41db31caf35231c377154716a99dfeb77626971f6dc69"
+    },
+    "afac2165a63d6d0d": {
+      "arm": "guided",
+      "case": "M3",
+      "repeat": 1,
+      "sha256": "074a8b837bb23a514a8dbcc6e60d87c0581c16581055f810a44e453581940b59"
+    },
+    "b0735dcd12d27a7d": {
+      "arm": "direct",
+      "case": "M3",
+      "repeat": 1,
+      "sha256": "dd304229db5b16e9c792a875a5fe29e3451f9547081eb83a32ec37651564d747"
+    },
+    "baa72bdc795fee89": {
+      "arm": "direct",
+      "case": "E3",
+      "repeat": 1,
+      "sha256": "1efb2d043546490e70e9fa657bbfb8b25a91c3483785492571c9d5e3183ddeac"
+    },
+    "be733f7a60c35e01": {
+      "arm": "guided",
+      "case": "C3",
+      "repeat": 1,
+      "sha256": "72ebbd2c47a615d7c4ce272397c16a0d55da9877c1682928498a9c93588d4dcd"
+    },
+    "cbf8dd7dbed1bdd1": {
+      "arm": "direct",
+      "case": "A3",
+      "repeat": 1,
+      "sha256": "9da69cedbb37bc45b2e206836aca528cef8c6e77e29db1b1e6508b114452ba92"
+    },
+    "e6de2868a4467394": {
+      "arm": "direct",
+      "case": "S3",
+      "repeat": 1,
+      "sha256": "9171033b8543bc3585e7694bd201bd080a713e6bf44da697a11a796c90bca317"
+    },
+    "ed88192d4d7cc7d2": {
+      "arm": "guided",
+      "case": "A3",
+      "repeat": 1,
+      "sha256": "e2d0c274bfb03a2e5941d11e84c2b2e133b3a7a02993825cf990956521333af4"
+    }
+  },
+  "model": "Work, same model family",
+  "protocol": 1,
+  "repeats": 1,
+  "rubric_sha256": "c8360d265c5e01d0224cc18745183b99573f163672b5a7b779e6aa5c46838b59",
+  "seed": "432d96ca0841daf95071a6ccf01ccbdb",
+  "settings": "Exploratory follow-up, five new Arabic cases once. direct = 1 generic instruction, guided = RC1. Limit 85 words, opposite positions, masked preference and marks. Runner 120-word counter not used for this comparison."
+}

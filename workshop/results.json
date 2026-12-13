@@ -1,0 +1,653 @@
+{
+  "1": {
+    "arm": "I+",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "busy-commits",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "early-expiry",
+              "stale-finish",
+              "blocked-housekeeping"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2": {
+    "arm": "D",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "first-wins",
+              "ignore-close"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "stale-finish",
+              "blocked-housekeeping",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "blocked-housekeeping"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "consume-denial"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "3": {
+    "arm": "I",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "no-expiry",
+              "early-expiry",
+              "blocked-housekeeping",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "stale-finish",
+              "consume-denial"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "4": {
+    "arm": "D",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "no-expiry",
+              "early-expiry",
+              "stale-finish",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "stale-finish",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "blocked-housekeeping"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "5": {
+    "arm": "I+",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "no-expiry",
+              "early-expiry",
+              "stale-finish",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "blocked-housekeeping"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry",
+              "consume-denial"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "6": {
+    "arm": "I",
+    "detected": 18,
+    "invalid": 0,
+    "false_alarms": 0,
+    "correct": 9,
+    "cases": {
+      "A": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "shared-performer",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "stale-close",
+              "shared-performer",
+              "first-wins",
+              "ignore-close",
+              "shared-label"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "shared-role",
+              "stale-close",
+              "shared-performer",
+              "ignore-close",
+              "shared-label"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "lost-no-commit",
+              "retry-reprint",
+              "forget-restart",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "busy-commits",
+              "overwrite"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "retry-reprint",
+              "forget-restart",
+              "shared-ticket",
+              "overwrite"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "detected": 6,
+        "missed": [],
+        "details": [
+          {
+            "status": "correct",
+            "detected": [
+              "no-expiry",
+              "early-expiry",
+              "blocked-housekeeping",
+              "consume-denial"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "stale-finish"
+            ]
+          },
+          {
+            "status": "correct",
+            "detected": [
+              "global-lock",
+              "no-expiry",
+              "early-expiry"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

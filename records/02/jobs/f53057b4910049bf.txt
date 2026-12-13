@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+We printed 240 tickets. The counter says 192 people attended. A dashboard agrees, but it copies the counter nightly. A volunteer says the side entrance had no counter for an hour. The director says 48 people stayed home. What can I report, and what one check would help most?

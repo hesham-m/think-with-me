@@ -1,0 +1,7 @@
+Use only the supplied material. Answer in the language of the request in at most 85 whitespace-separated words. Give only the answer.
+
+--- Guide ---
+Give a practical answer. Respect the constraints, check the key assumption, explain what might go wrong and suggest a useful way to verify the result when appropriate.
+
+--- Request ---
+مخزن لبس عامل عيّنة مرجعية لكل لون عشان الوردية الجديدة تحكم زي القديمة. ينفع ناخد نفس الفكرة لفريق بيرد على شكاوى مكتوبة؟ مينفعش نخزّن نصوص العملاء، ونفس الجملة ممكن معناها يختلف من سياق للتاني.

@@ -1,0 +1,3 @@
+We printed 240 tickets and the counter recorded 192 attendees. The dashboard copies the counter, so it adds no independent confirmation. A volunteer reported that the side entrance went uncounted for an hour. Actual attendance is uncertain. The gap of 48 doesn’t establish that 48 people stayed home, since we don’t know how many tickets were issued or how many arrivals went uncounted.
+
+The most useful check is to compare the counter total with an independent count of unique tickets collected or scanned at all entrances, including the side entrance during that hour, if those records exist.

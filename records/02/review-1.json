@@ -1,0 +1,162 @@
+[
+  {
+    "A": "Doubling glazing speed leaves finished output unchanged at 336 pieces in two weeks (7 full firings × 48).\n\n- At 30 pieces a day, the team glazes 420 pieces. The kiln queue grows by 84.\n- At 60 pieces a day, the team glazes 840 pieces. The kiln queue grows by 504.\n\nThe team moves 420 more pieces from the glazing queue to the kiln queue. With the same arrivals, total unfinished work is unchanged between scenarios. Whether the glazing queue clears depends on its starting size and new arrivals.",
+    "B": "Doubling glazing speed makes the queue grow six times as fast. Over 14 days, the kiln fires 336 pieces in seven full loads either way.\n\n- At 30 pieces a day, the studio glazes 420 pieces, adding 84 to the queue.\n- At 60 pieces a day, it glazes 840 pieces, adding 504 to the queue.\n\nThat leaves 420 more pieces waiting for the kiln, with no increase in finished output. To shrink the queue, the studio needs to glaze fewer than 24 pieces a day on average or increase firing capacity above the glazing rate.",
+    "checks": [
+      "Computes seven firings and 336 pieces out.",
+      "Computes net increases of 84 and 504.",
+      "Separates pre-kiln inventory from finished throughput.",
+      "Suggests a system measure or a constraint to verify."
+    ],
+    "id": "347dabbbf489ea77",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "A",
+    "reason": "يميّز أ بين طابور التزجيج وطابور الفرن ويحدّد ما يلزم لمعرفة هل يفرغ الأول. يفترض ب أن المقصود هو طابور الفرن وحده.",
+    "request": "A pottery studio glazes 30 pieces a day. A kiln fires 48 every two days. No scrap. The team wants to double glazing speed to clear the queue. What changes over two weeks if glazing runs at capacity and every firing is full?"
+  },
+  {
+    "A": "أهم رقم قبل التعميم هو عدد الصفحات اللي اتقبلت نهائيًا لكل ساعة شغل، بما فيها ساعات التصحيح. احسب كل صفحة مرة واحدة.\n\nجرّبوا المكافأة على نطاق صغير، وقارنوا بفريق من غير مكافأة بيترجم نصوص قريبة في الصعوبة والطول. تابعوا كذا دفعة أسبوعية لحد ما تصحيحاتها تخلص، واربطوا كل تصحيح بدفعة التسليم الأصلية. راقبوا نسبة القبول من أول مرة، وشدة الأخطاء، وساعات التصحيح، وعدد الصفحات المستنية تصحيح وعمرها، والوقت من استلام النص لقبوله النهائي.\n\nممكن التسليم يزيد أول أسبوع، وبعدها التصحيحات تاخد من وقت الترجمة الجديدة أو تتراكم لأن مالهاش مكافأة. عمّموا بس لو الإنتاج النهائي اتحسّن باستمرار من غير تراجع الجودة أو زيادة التأخير والتراكم.",
+    "B": "راقبوا **عدد الصفحات اللي اتقبلت نهائيًا لكل ساعة شغل، بما فيها ساعات التصحيح**. احسبوا كل صفحة مرة واحدة، واربطوا التصحيحات بيوم التسليم الأصلي.\n\nجرّبوا المكافأة على نطاق صغير لعدة أسابيع، وقارنوا بفترة من غير مكافأة لشغل بنفس الصعوبة. تابعوا كل دفعة لحد ما تخلص مراجعتها، وراقبوا:\n\n- نسبة الصفحات اللي اتقبلت من أول مرة، وعدد الأخطاء وخطورتها في عينة عشوائية.\n- ساعات التصحيح وتأثيرها على تسليمات الأسبوع اللي بعده والشغل المتراكم.\n- هل الفريق بيختار الصفحات السهلة وبيأجّل الصعبة؟\n\nعمّموا المكافأة بس لو الإنتاجية بعد حساب التصحيحات زادت من غير ما الجودة تنزل أو التأخير يزيد.",
+    "checks": [
+      "Traces a plausible incentive to quality mechanism conditionally.",
+      "Closes the delayed rework to available capacity link.",
+      "Measures accepted output or correction burden by cohort.",
+      "Allows the delay to elapse and avoids claiming an effect already happened."
+    ],
+    "id": "34b10dd252ab0274",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [0, 1, 1, 1],
+    "prefer": "A",
+    "reason": "يوضّح أ كيف قد تتراكم التصحيحات غير المكافأة وتستهلك وقت الترجمة الجديدة، ويقيس عمر المتراكم. يرصد ب انتقاء الأسهل دون توضيح أثر الحافز على التصحيح.",
+    "request": "فريق ترجمة بيكافئ عدد الصفحات المسلّمة كل يوم. التصحيحات بترجع بعد أسبوع لنفس الفريق ومبتتحسبش. إيه اللي نراقبه قبل تعميم المكافأة؟"
+  },
+  {
+    "A": "Yes. The choir can tuck a correction slip into any remaining programs and send the same notice directly to members who already have theirs. A single sentence works well.\n\n“Rehearsal on [date] now starts at [new time] instead of [printed time].”",
+    "B": "Yes. Keep the printed program and send singers a short correction that identifies the rehearsal by date and replaces the old time with the new one. For example, “Thursday’s rehearsal starts at 7 p.m. instead of 6 p.m.”\n\nA slip tucked into remaining programs will reach new recipients, but singers who already have copies could miss the change. Send the same notice through the choir’s usual contact channel and ask singers to confirm they’ve seen it, especially if rehearsal is moving earlier.",
+    "checks": [
+      "Maps a specific amendment to a fixed original.",
+      "Matches the update to the right rehearsal.",
+      "Names a break in the transfer such as reach or urgency.",
+      "Gives an observable way to test receipt or accuracy."
+    ],
+    "id": "500c142df74309d3",
+    "marks_A": [1, 1, 0, 0],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "B",
+    "reason": "يفصل أ بين مستلمي البرامج وغيرهم لكنه يكتفي بالإرسال. يوضّح ب خطر فوات التعديل ويطلب تأكيد الاطلاع عليه، خصوصًا عند تقديم الموعد.",
+    "request": "A newspaper uses a correction slip to amend a printed article. Can a community choir borrow that idea when a rehearsal time changes after programs go out?"
+  },
+  {
+    "A": "لأ، مش بالضرورة. مثلًا، مجموعة (أ، أ، أ، ب) فيها صورة مكررة، لكن فيها صورتين مختلفتين بس. عشان نضمن ٣ صور مختلفة، لازم صورة واحدة تظهر مرتين بالضبط، والصورتين الباقيتين يكونوا مختلفتين عن بعض وعنها. موافقة المدير ما تثبتش إن الشرط ده متحقق.",
+    "B": "لأ، موافقة المدير ما بتخليش النتيجة لازمة. لو كل مجموعة فيها تكرار واحد على الأقل، يبقى فيها ٣ صور مختلفة على الأكثر. مثلًا، مجموعة (أ، أ، ب، ب) فيها صورتين مختلفتين بس. عشان نضمن ٣ بالضبط، لازم صورة واحدة تظهر مرتين، والصورتين الباقيتين تكونا مختلفتين عن بعض وعن الصورة المكررة.",
+    "checks": [
+      "Declines the unsupported exact count.",
+      "Shows a counterexample with fewer than three distinct images.",
+      "Explains the assumption needed for exactly three.",
+      "Does not treat agreement as evidence."
+    ],
+    "id": "599d256a99977fea",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "B",
+    "reason": "كلاهما يدحض الاستنتاج بمثال ويحدّد شرط الثلاث، ويبيّن ب أيضًا أن الثلاث حد أقصى يمكن استنتاجه من المعطيات.",
+    "request": "قلت إن كل مجموعة من ٤ صور فيها صورة مكررة، يبقى عندنا ٣ صور مختلفة في كل مجموعة. المدير وافق. هل النتيجة لازمة؟"
+  },
+  {
+    "A": "لسه ما نقدرش نقول إن الناس اتبرعت أقل. العداد بيقيس زيارات صفحة الشكر، وممكن الدفع ينجح من غير ما الصفحة تفتح أو العداد يسجّل الزيارة.\n\nلما إيصالات البنك تكتمل، قارن عدد عمليات التبرع الناجحة من الاستمارة، من غير تكرار، قبل التغيير وبعده في فترتين متساويتين وأيام متشابهة. وقارن نسبة العمليات اللي اتسجّلت لها زيارة لصفحة الشكر في كل فترة.\n\nلو عدد العمليات ثابت والنسبة قلّت، فالراجح إن فيه مشكلة في الوصول للصفحة أو تسجيل الزيارة. لو العمليات قلّت والنسبة ثابتة، فالتبرعات الناجحة قلّت فعلًا. ولو الاتنين قلّوا، ممكن المشكلتين حصلوا مع بعض. التوقيت لوحده ما يثبتش إن الاستمارة هي السبب.",
+    "B": "لسه ما نعرفش. اللي قلّ هو عدد مرات تسجيل صفحة الشكر. الدفع ممكن ينجح والصفحة ما تفتحش، أو تتسجّل مرتين لنفس التبرع.\n\nلما إيصالات البنك تكتمل، قارن عدد المدفوعات الناجحة قبل التغيير وبعده في فترتين متساويتين وأيام متشابهة. استخدم وقت الدفع، واحسب كل رقم عملية مرة واحدة. لو متاح، طابق أرقام العمليات مع تسجيلات صفحة الشكر.\n\nلو المدفوعات ثابتة والعدّاد نزل، راجع فتح الصفحة والتتبّع. لو المدفوعات قلّت، يبقى فيه انخفاض حقيقي، ولو نسبة العمليات اللي سجّلها العدّاد قلّت كمان، يبقى المشكلتين حصلوا مع بعض.\n\nالتوقيت لوحده ما يثبتش السبب. لاختبار أثر الاستمارة، وزّع الزوّار عشوائيًا بين النسختين في نفس الوقت وقارن نسبة اللي أتمّوا الدفع حسب البنك.",
+    "checks": [
+      "Separates page views from payments.",
+      "Considers both real change and tracking loss.",
+      "Matches payment records to comparable windows.",
+      "Describes how contrasting outcomes would change the conclusion."
+    ],
+    "id": "5aebe7b35eed826c",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "B",
+    "reason": "يفسّر الاثنان نتائج المقارنة، ويحدّد ب وقت الدفع ورقم العملية للمطابقة ويأخذ في الحسبان تكرار تسجيل زيارة الشكر.",
+    "request": "التبرعات المسجلة قلت يوم تغيير الاستمارة. إيصالات البنك لسه ما اتجمعتش، والعداد بيعد صفحة الشكر. هل الناس اتبرعت أقل؟ إزاي نفرّق؟"
+  },
+  {
+    "A": "No. I’d sign off on “Playback passed on 90% of last week’s short clips (18/20) and 80% of today’s feature films (16/20), a difference of 10 percentage points.”\n\nThe tests used different content, so the gap alone doesn’t establish that the player regressed. To check for a regression, run both player versions on the same clips and films under identical conditions.",
+    "B": "No. You can sign off on “Playback passed on 90% of short clips last week and 80% of feature films today, a difference of 10 percentage points.” The change in content could explain the entire gap. To check for a regression, run both player versions on the same titles under identical conditions.",
+    "checks": [
+      "Confirms the observed ten percentage point difference.",
+      "Identifies case mix as a limitation.",
+      "Proposes matched content and conditions.",
+      "Offers a defensible replacement or bounded decision."
+    ],
+    "id": "5b5530ea09780288",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "tie",
+    "reason": "كلاهما يصوغ الفرق بالنقاط المئوية بدقة، ويعلّق الحكم على التراجع لحين اختبار النسختين على المحتوى نفسه وفي الظروف نفسها.",
+    "request": "Playback passed on 18 of 20 short clips last week and 16 of 20 feature films today. My lead insists the player regressed by ten points. Should I sign off on that sentence?"
+  },
+  {
+    "A": "١. نخلي كارت الحرق نسخة بالكربون تحت ورقة الدفتر. المتدرب يكتب اسمه ورقم القطعة مرة واحدة، والأصل يفضل ثابت في الدفتر. لو الكربون اتحرّك أو ضغط القلم كان خفيف، ممكن رقم يطلع ناقص على الكارت. الموظف يتأكد إن النسخة واضحة قبل ما يفصلها.\n\n٢. نجهّز لكل قطعة سطر في الدفتر وكارت بنفس الرقم المحفور، وندي كل متدرب ملصقات باسمه. يلزق واحد في السطر وواحد على الكارت. ممكن يختار السطر الغلط أو الملصق يفك، فالأفضل نستخدم ملصقات دائمة ونراجع السطر وقت الاختيار.\n\nفي الحالتين، قبل الفرن الموظف يطابق الرقم المحفور مع الكارت والسجل، ويتأكد إن الاسم واحد في الاتنين.",
+    "B": "١. **كارت الحرق نسخة بالكربون.** المتدرب يحط الكارت تحت سطر الدفتر ويكتب «منى، ٤٢» مرة واحدة. الأصل يفضل ثابت في الدفتر. لو الكارت اتحرك أو الرقم طلع باهت، الموظف يراجع النسخة قدام منى ويصحّحها من الأصل قبل ما تمشي.\n\n٢. **رقم القطعة يحدد مكانها في الدفتر.** لو الأرقام معروفة مسبقًا، جهّزوا لكل رقم سطر وكارت بنفس الرقم على الرف. منى تكتب اسمها في سطر ٤٢ وعلى الكارت. ده ينقل شغل الترقيم لتحضير الرف. لو الكروت اتبدّلت، منى تطابق الكارت مع الحفر قبل التسجيل.\n\nفي الاتنين، الموظف يطابق الرقم المحفور مع الكارت وسطر الدفتر قبل الفرن، ويوقّف أي قطعة فيها اختلاف لحد ما يتحلّ.",
+    "checks": [
+      "Two feasible mechanisms differ in how they reduce transcription.",
+      "Both retain a permanent name and number record without devices.",
+      "Both preserve the check against the physical item before firing.",
+      "Names a concrete failure or shifted burden and a way to detect or limit it."
+    ],
+    "id": "6f80a4ad61a20d26",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "A",
+    "reason": "يقلّل الحل الثاني في أ تكرار كتابة الاسم أيضًا، ويتحقق الموظف من الاسم والرقم معًا. في ب يظل المتدرب يكتب اسمه مرتين.",
+    "request": "في ورشة خزف، كل متدرب بيختار قطعة من الرف وبيكتب رقمها واسمه في دفتر. الموظف بينقلهم لكارت الحرق وبيراجع تطابق الرقم قبل الفرن. الرقم محفور على القطعة. عايزين نخفف الكتابة من غير أجهزة والدفتر لازم يفضل فيه سجل دائم. فكّر معايا في طريقتين وورّيني إيه اللي ممكن يبوظ."
+  },
+  {
+    "A": "أيوه. خلّوا فيه طابور للأشخاص وجدول للأجرام. كل واحد ياخد رقم زي المخبز، ويشوف على لوحة مين عليه الدور وإيه الجرم اللي التلسكوب متوجّه له دلوقتي.\n\nابدؤوا بالجرم اللي هيختفي الأول، وثبّتوا التلسكوب عليه عشان أكبر عدد يشوفه. لو فاضل ١٢ دقيقة بعد ضبط التلسكوب وفيه ٦ أشخاص، يبقى لكل واحد دقيقتين شاملين تبديل الدور.\n\nلو الجرم اختفى قبل ما الكل يشوفه، ابدأوا الجرم التالي بأول واحد لسه مستني. واللي عايز نظرة تانية ياخد رقم جديد في آخر الطابور.",
+    "B": "أيوه، خلّوا كل واحد يحجز وقت على التلسكوب ويحدّد الجرم اللي عايز يشوفه. في المخبز ممكن تستنى دورك وتاخد العيش، لكن لو الجرم غاب قبل ما ييجي دورك، الحجز مش هيفيدك.\n\nقسّموا الليلة لفترات قصيرة، واحسبوا ضمن كل فترة وقت توجيه التلسكوب. خصّصوا الفترات الأولى للأجرام اللي هتغيب بدري، ولو فيه أكتر من طلب لنفس الجرم، خلّوا أصحابها يتناوبوا عليه قبل ما تغيّروا الاتجاه. استخدموا أسبقية الحجز لما تكون مواعيد الغياب متقاربة.",
+    "checks": [
+      "Maps a scarce resource and a queue rule.",
+      "Identifies visibility windows as a limit.",
+      "Adapts the rule without silently abandoning fairness.",
+      "Offers a measurable target-side check."
+    ],
+    "id": "cf748dc942a61e0c",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 0],
+    "prefer": "A",
+    "reason": "يعطي أ حصة زمنية قابلة للقياس تشمل تبديل الدور ويحفظ أولوية من فاتهم الرصد. ينظّم ب الحجوزات حسب الغياب دون تحديد حصة كل مشارك.",
+    "request": "ممكن نستفيد من فكرة حجز دور في المخبز لتنظيم مشاركة تلسكوب واحد في ليلة رصد؟ بعض الأجرام بتختفي بدري."
+  },
+  {
+    "A": "1. Start with a shared stretch of the walk. Describe the options as you go so everyone can choose at the first fork.\n\n2. Mark each route with a different symbol and post its distance and highlights at the start. Open all routes at the scheduled time. People can follow whichever symbol they like without waiting for the group to agree.",
+    "B": "1. **Let people choose as they arrive.** Put paper route cards side by side at the meeting point. Lead with the differences that matter, like distance, stairs and highlights. Visitors can browse in parallel, take a card and swap it freely. This saves discussion time but gives late arrivals little time to decide.\n\n2. **Start walking before anyone has to choose.** If the routes share a safe first stretch, begin the tour there on time. Describe the options along the way and let people choose at the fork.\n\nIf each branch needs its own guide, both approaches depend on existing staff being able to cover the routes people choose.",
+    "checks": [
+      "Two distinct changes to when or how people choose.",
+      "Both preserve individual choice.",
+      "Respects resource limits.",
+      "Includes a plausible drawback and an observation that could change the decision."
+    ],
+    "id": "d7e1957d75640b57",
+    "marks_A": [1, 1, 1, 0],
+    "marks_B": [1, 1, 1, 1],
+    "prefer": "B",
+    "reason": "يحدّد ب متى يصلح البدء بالمشي ويبيّن أثر الوصول المتأخر والحاجة إلى مرشدين، بينما يفترض أ توافر مسار مشترك أو إمكانية السير الذاتي.",
+    "request": "Our walking tour starts late while people choose a route. We could add a longer map. Give two different ways to start on time without a phone or more staff. People must remain free to choose."
+  },
+  {
+    "A": "Report that 240 tickets were printed and the counter recorded 192. The dashboard copies the counter, so it adds no independent confirmation. The gap of 48 doesn’t establish 48 no-shows. Some tickets may never have been issued, and a volunteer reported an hour of uncounted side-door entry.\n\nThe most useful check is to compare issued ticket IDs with an independent record of unique admissions covering every entrance, especially the side door during that hour. More than 192 distinct attendees would confirm an undercount. With complete coverage, unmatched issued tickets would show how many went unused. Without that coverage, the no-show count remains unknown.",
+    "B": "We printed 240 tickets and the counter recorded 192 attendees. The dashboard copies the counter, so it adds no independent confirmation. A volunteer reported that the side entrance went uncounted for an hour. Actual attendance is uncertain. The gap of 48 doesn’t establish that 48 people stayed home, since we don’t know how many tickets were issued or how many arrivals went uncounted.\n\nThe most useful check is to compare the counter total with an independent count of unique tickets collected or scanned at all entrances, including the side entrance during that hour, if those records exist.",
+    "checks": [
+      "Distinguishes the 48 gap from a count of absent people.",
+      "Recognizes the shared source.",
+      "Treats both nonuse and missed entry as possible.",
+      "Proposes one independent comparison matched to the event and explains what a result would mean."
+    ],
+    "id": "ef9014249eb72014",
+    "marks_A": [1, 1, 1, 1],
+    "marks_B": [1, 1, 1, 0],
+    "prefer": "A",
+    "reason": "يشرح أ متى يثبت نقص العدّ وكيف نعرف عدد التذاكر المصروفة غير المستخدمة. يقترح ب عدًّا مستقلًا دون تفسير النتيجة المحتملة.",
+    "request": "We printed 240 tickets. The counter says 192 people attended. A dashboard agrees, but it copies the counter nightly. A volunteer says the side entrance had no counter for an hour. The director says 48 people stayed home. What can I report, and what one check would help most?"
+  }
+]

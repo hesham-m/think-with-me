@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+فريق ترجمة بيكافئ عدد الصفحات المسلّمة كل يوم. التصحيحات بترجع بعد أسبوع لنفس الفريق ومبتتحسبش. إيه اللي نراقبه قبل تعميم المكافأة؟

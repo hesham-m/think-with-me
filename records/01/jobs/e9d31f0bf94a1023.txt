@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+في ورشة خزف، كل متدرب بيختار قطعة من الرف وبيكتب رقمها واسمه في دفتر. الموظف بينقلهم لكارت الحرق وبيراجع تطابق الرقم قبل الفرن. الرقم محفور على القطعة. عايزين نخفف الكتابة من غير أجهزة والدفتر لازم يفضل فيه سجل دائم. فكّر معايا في طريقتين وورّيني إيه اللي ممكن يبوظ.

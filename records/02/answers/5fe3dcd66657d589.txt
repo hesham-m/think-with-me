@@ -1,0 +1,3 @@
+Report that 240 tickets were printed and the counter recorded 192. The dashboard copies the counter, so it adds no independent confirmation. The gap of 48 doesn’t establish 48 no-shows. Some tickets may never have been issued, and a volunteer reported an hour of uncounted side-door entry.
+
+The most useful check is to compare issued ticket IDs with an independent record of unique admissions covering every entrance, especially the side door during that hour. More than 192 distinct attendees would confirm an undercount. With complete coverage, unmatched issued tickets would show how many went unused. Without that coverage, the no-show count remains unknown.

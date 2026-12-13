@@ -1,0 +1,8 @@
+Doubling glazing speed adds 420 more pieces to the kiln queue over two weeks. Seven full firings finish 336 pieces either way.
+
+| Glazing rate | Pieces glazed in 14 days | Change in kiln queue |
+|---|---:|---:|
+| 30/day | 420 | +84 |
+| 60/day | 840 | +504 |
+
+If the queue is waiting for glaze, the faster team can move 420 extra pieces through that step. Whether it clears that queue depends on the starting backlog and new arrivals. The kiln averages 24 pieces a day, so its queue grows at either glazing rate.

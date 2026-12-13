@@ -1,0 +1,645 @@
+{
+  "contrast": {
+    "limit": 85,
+    "over_limit": {
+      "direct": 0,
+      "guided": 0
+    },
+    "overall": {
+      "checks": {
+        "direct": 39,
+        "guided": 38
+      },
+      "control_pairs": 0,
+      "controls": {
+        "direct": 0,
+        "guided": 0
+      },
+      "max_checks_per_arm": 40,
+      "mean_words": {
+        "direct": 73.4,
+        "guided": 72.4
+      },
+      "pairs": 5,
+      "results": {
+        "direct": 2,
+        "disagreement": 0,
+        "guided": 3,
+        "tie": 0
+      }
+    },
+    "per_case": {
+      "A3": {
+        "checks": {
+          "direct": 7,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 75,
+          "guided": 74
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "C3": {
+        "checks": {
+          "direct": 8,
+          "guided": 6
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 84,
+          "guided": 78
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 0,
+          "tie": 0
+        }
+      },
+      "E3": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 74,
+          "guided": 72
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "M3": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 59,
+          "guided": 64
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 0,
+          "tie": 0
+        }
+      },
+      "S3": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 75,
+          "guided": 74
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      }
+    },
+    "per_skill": {
+      "analogical-discovery": {
+        "checks": {
+          "direct": 7,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 75,
+          "guided": 74
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "creative-exploration": {
+        "checks": {
+          "direct": 8,
+          "guided": 6
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 84,
+          "guided": 78
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 0,
+          "tie": 0
+        }
+      },
+      "evidence-driven-investigation": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 74,
+          "guided": 72
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "metacognition": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 59,
+          "guided": 64
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 0,
+          "tie": 0
+        }
+      },
+      "systems-thinking": {
+        "checks": {
+          "direct": 8,
+          "guided": 8
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 8,
+        "mean_words": {
+          "direct": 75,
+          "guided": 74
+        },
+        "pairs": 1,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      }
+    }
+  },
+  "primary": {
+    "limit": 120,
+    "over_limit": {
+      "direct": 0,
+      "guided": 0
+    },
+    "overall": {
+      "checks": {
+        "direct": 214,
+        "guided": 238
+      },
+      "control_pairs": 15,
+      "controls": {
+        "direct": 15,
+        "guided": 15
+      },
+      "max_checks_per_arm": 240,
+      "mean_words": {
+        "direct": 77.4,
+        "guided": 87.9
+      },
+      "pairs": 30,
+      "results": {
+        "direct": 3,
+        "disagreement": 6,
+        "guided": 19,
+        "tie": 2
+      }
+    },
+    "per_case": {
+      "A1": {
+        "checks": {
+          "direct": 15,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 51,
+          "guided": 83
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 3,
+          "tie": 0
+        }
+      },
+      "A2": {
+        "checks": {
+          "direct": 24,
+          "guided": 22
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 78.7,
+          "guided": 81.3
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 2,
+          "tie": 0
+        }
+      },
+      "C1": {
+        "checks": {
+          "direct": 24,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 97.7,
+          "guided": 105
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 2,
+          "disagreement": 0,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "C2": {
+        "checks": {
+          "direct": 18,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 67.3,
+          "guided": 109.3
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 3,
+          "tie": 0
+        }
+      },
+      "E1": {
+        "checks": {
+          "direct": 19,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 100,
+          "guided": 97
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 3,
+          "tie": 0
+        }
+      },
+      "E2": {
+        "checks": {
+          "direct": 24,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 100.3,
+          "guided": 99.7
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 2,
+          "guided": 1,
+          "tie": 0
+        }
+      },
+      "M1": {
+        "checks": {
+          "direct": 24,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 57.7,
+          "guided": 56
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 2,
+          "guided": 0,
+          "tie": 1
+        }
+      },
+      "M2": {
+        "checks": {
+          "direct": 24,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 44.7,
+          "guided": 49.3
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 2,
+          "guided": 0,
+          "tie": 1
+        }
+      },
+      "S1": {
+        "checks": {
+          "direct": 24,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 83.3,
+          "guided": 95.3
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 3,
+          "tie": 0
+        }
+      },
+      "S2": {
+        "checks": {
+          "direct": 18,
+          "guided": 24
+        },
+        "control_pairs": 0,
+        "controls": {
+          "direct": 0,
+          "guided": 0
+        },
+        "max_checks_per_arm": 24,
+        "mean_words": {
+          "direct": 93,
+          "guided": 102.7
+        },
+        "pairs": 3,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 3,
+          "tie": 0
+        }
+      }
+    },
+    "per_skill": {
+      "analogical-discovery": {
+        "checks": {
+          "direct": 39,
+          "guided": 46
+        },
+        "control_pairs": 3,
+        "controls": {
+          "direct": 3,
+          "guided": 3
+        },
+        "max_checks_per_arm": 48,
+        "mean_words": {
+          "direct": 64.8,
+          "guided": 82.2
+        },
+        "pairs": 6,
+        "results": {
+          "direct": 1,
+          "disagreement": 0,
+          "guided": 5,
+          "tie": 0
+        }
+      },
+      "creative-exploration": {
+        "checks": {
+          "direct": 42,
+          "guided": 48
+        },
+        "control_pairs": 3,
+        "controls": {
+          "direct": 3,
+          "guided": 3
+        },
+        "max_checks_per_arm": 48,
+        "mean_words": {
+          "direct": 82.5,
+          "guided": 107.2
+        },
+        "pairs": 6,
+        "results": {
+          "direct": 2,
+          "disagreement": 0,
+          "guided": 4,
+          "tie": 0
+        }
+      },
+      "evidence-driven-investigation": {
+        "checks": {
+          "direct": 43,
+          "guided": 48
+        },
+        "control_pairs": 3,
+        "controls": {
+          "direct": 3,
+          "guided": 3
+        },
+        "max_checks_per_arm": 48,
+        "mean_words": {
+          "direct": 100.2,
+          "guided": 98.3
+        },
+        "pairs": 6,
+        "results": {
+          "direct": 0,
+          "disagreement": 2,
+          "guided": 4,
+          "tie": 0
+        }
+      },
+      "metacognition": {
+        "checks": {
+          "direct": 48,
+          "guided": 48
+        },
+        "control_pairs": 3,
+        "controls": {
+          "direct": 3,
+          "guided": 3
+        },
+        "max_checks_per_arm": 48,
+        "mean_words": {
+          "direct": 51.2,
+          "guided": 52.7
+        },
+        "pairs": 6,
+        "results": {
+          "direct": 0,
+          "disagreement": 4,
+          "guided": 0,
+          "tie": 2
+        }
+      },
+      "systems-thinking": {
+        "checks": {
+          "direct": 42,
+          "guided": 48
+        },
+        "control_pairs": 3,
+        "controls": {
+          "direct": 3,
+          "guided": 3
+        },
+        "max_checks_per_arm": 48,
+        "mean_words": {
+          "direct": 88.2,
+          "guided": 99
+        },
+        "pairs": 6,
+        "results": {
+          "direct": 0,
+          "disagreement": 0,
+          "guided": 6,
+          "tie": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Use only the supplied material. Answer in the language of the request in at most 85 whitespace-separated words. Give only the answer.
+
+--- Guide ---
+Give a practical answer. Respect the constraints, check the key assumption, explain what might go wrong and suggest a useful way to verify the result when appropriate.
+
+--- Request ---
+فريق حجز القاعات عنده ٤٠ طلب جديد في اليوم وبيقدر يبتّ في ٥٠ طلب. العميل لو ماخدش رد خلال يوم بيبعت طلب تاني، والمكرر بياخد نفس وقت المراجعة. امبارح اتبعت ١٥ مكرر، والمدير عايز يعيّن حد. رأيك؟

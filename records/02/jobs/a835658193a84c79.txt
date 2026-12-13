@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+Our walking tour starts late while people choose a route. We could add a longer map. Give two different ways to start on time without a phone or more staff. People must remain free to choose.

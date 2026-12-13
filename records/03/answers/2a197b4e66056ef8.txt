@@ -1,0 +1,1 @@
+No. The pass rate was 90% for short clips last week and 80% for feature films today. That’s a 10-percentage-point difference, but both the timing and the content changed. To check for a regression, compare both player versions on the same clips and films under the same conditions.

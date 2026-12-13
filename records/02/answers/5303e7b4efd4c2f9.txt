@@ -1,0 +1,1 @@
+No. You can sign off on “Playback passed on 90% of short clips last week and 80% of feature films today, a difference of 10 percentage points.” The change in content could explain the entire gap. To check for a regression, run both player versions on the same titles under identical conditions.

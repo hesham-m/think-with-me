@@ -1,0 +1,3 @@
+Report that 240 tickets were printed and the counter recorded 192 attendees. The difference of 48 doesn’t establish 48 no-shows. We don’t know how many tickets were issued, and the volunteer’s report suggests some arrivals may have gone uncounted. The dashboard repeats the counter’s data.
+
+The most useful check is to reconcile issued ticket IDs with any independent admission records covering every entrance, especially the reported hour at the side entrance. Count each ticket once. This would distinguish unused tickets from admissions the counter missed. If those records lack coverage, leave the no-show count unknown.

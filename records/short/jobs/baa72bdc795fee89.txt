@@ -1,0 +1,7 @@
+Use only the supplied material. Answer in the language of the request in at most 85 whitespace-separated words. Give only the answer.
+
+--- Guide ---
+Give a practical answer. Respect the constraints, check the key assumption, explain what might go wrong and suggest a useful way to verify the result when appropriate.
+
+--- Request ---
+يوم الاتنين لوحة الصيانة عرضت ٨ بلاغات لسه مفتوحة من أصل ٥٠، وملف المحاسب لنفس الـ٥٠ بيقول ١٢. اللوحة بتستبعد اللي مستني رد العميل، والمحاسب بيقول إن السبب أكيد الأربع بلاغات دي. مش عارفين توقيت تصدير الملف. أقول للمدير إيه وإيه أول حاجة أراجعها؟

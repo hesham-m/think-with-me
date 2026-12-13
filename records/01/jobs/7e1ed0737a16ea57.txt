@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+ممكن نستفيد من فكرة حجز دور في المخبز لتنظيم مشاركة تلسكوب واحد في ليلة رصد؟ بعض الأجرام بتختفي بدري.

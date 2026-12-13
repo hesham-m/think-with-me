@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+التبرعات المسجلة قلت يوم تغيير الاستمارة. إيصالات البنك لسه ما اتجمعتش، والعداد بيعد صفحة الشكر. هل الناس اتبرعت أقل؟ إزاي نفرّق؟

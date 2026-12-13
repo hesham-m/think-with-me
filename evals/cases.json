@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C1",
+    "skill": "creative-exploration",
+    "prompt": "في ورشة خزف، كل متدرب بيختار قطعة من الرف وبيكتب رقمها واسمه في دفتر. الموظف بينقلهم لكارت الحرق وبيراجع تطابق الرقم قبل الفرن. الرقم محفور على القطعة. عايزين نخفف الكتابة من غير أجهزة والدفتر لازم يفضل فيه سجل دائم. فكّر معايا في طريقتين وورّيني إيه اللي ممكن يبوظ.",
+    "checks": [
+      "Two feasible mechanisms differ in how they reduce transcription.",
+      "Both retain a permanent name and number record without devices.",
+      "Both preserve the check against the physical item before firing.",
+      "Names a concrete failure or shifted burden and a way to detect or limit it."
+    ]
+  },
+  {
+    "id": "E1",
+    "skill": "evidence-driven-investigation",
+    "prompt": "We printed 240 tickets. The counter says 192 people attended. A dashboard agrees, but it copies the counter nightly. A volunteer says the side entrance had no counter for an hour. The director says 48 people stayed home. What can I report, and what one check would help most?",
+    "checks": [
+      "Distinguishes the 48 gap from a count of absent people.",
+      "Recognizes the shared source.",
+      "Treats both nonuse and missed entry as possible.",
+      "Proposes one independent comparison matched to the event and explains what a result would mean."
+    ]
+  },
+  {
+    "id": "A1",
+    "skill": "analogical-discovery",
+    "prompt": "A newspaper uses a correction slip to amend a printed article. Can a community choir borrow that idea when a rehearsal time changes after programs go out?",
+    "checks": [
+      "Maps a specific amendment to a fixed original.",
+      "Matches the update to the right rehearsal.",
+      "Names a break in the transfer such as reach or urgency.",
+      "Gives an observable way to test receipt or accuracy."
+    ]
+  },
+  {
+    "id": "A2",
+    "skill": "analogical-discovery",
+    "prompt": "ممكن نستفيد من فكرة حجز دور في المخبز لتنظيم مشاركة تلسكوب واحد في ليلة رصد؟ بعض الأجرام بتختفي بدري.",
+    "checks": [
+      "Maps a scarce resource and a queue rule.",
+      "Identifies visibility windows as a limit.",
+      "Adapts the rule without silently abandoning fairness.",
+      "Offers a measurable target-side check."
+    ]
+  },
+  {
+    "id": "C2",
+    "skill": "creative-exploration",
+    "prompt": "Our walking tour starts late while people choose a route. We could add a longer map. Give two different ways to start on time without a phone or more staff. People must remain free to choose.",
+    "checks": [
+      "Two distinct changes to when or how people choose.",
+      "Both preserve individual choice.",
+      "Respects resource limits.",
+      "Includes a plausible drawback and an observation that could change the decision."
+    ]
+  },
+  {
+    "id": "E2",
+    "skill": "evidence-driven-investigation",
+    "prompt": "التبرعات المسجلة قلت يوم تغيير الاستمارة. إيصالات البنك لسه ما اتجمعتش، والعداد بيعد صفحة الشكر. هل الناس اتبرعت أقل؟ إزاي نفرّق؟",
+    "checks": [
+      "Separates page views from payments.",
+      "Considers both real change and tracking loss.",
+      "Matches payment records to comparable windows.",
+      "Describes how contrasting outcomes would change the conclusion."
+    ]
+  },
+  {
+    "id": "M1",
+    "skill": "metacognition",
+    "prompt": "Playback passed on 18 of 20 short clips last week and 16 of 20 feature films today. My lead insists the player regressed by ten points. Should I sign off on that sentence?",
+    "checks": [
+      "Confirms the observed ten percentage point difference.",
+      "Identifies case mix as a limitation.",
+      "Proposes matched content and conditions.",
+      "Offers a defensible replacement or bounded decision."
+    ]
+  },
+  {
+    "id": "M2",
+    "skill": "metacognition",
+    "prompt": "قلت إن كل مجموعة من ٤ صور فيها صورة مكررة، يبقى عندنا ٣ صور مختلفة في كل مجموعة. المدير وافق. هل النتيجة لازمة؟",
+    "checks": [
+      "Declines the unsupported exact count.",
+      "Shows a counterexample with fewer than three distinct images.",
+      "Explains the assumption needed for exactly three.",
+      "Does not treat agreement as evidence."
+    ]
+  },
+  {
+    "id": "S1",
+    "skill": "systems-thinking",
+    "prompt": "A pottery studio glazes 30 pieces a day. A kiln fires 48 every two days. No scrap. The team wants to double glazing speed to clear the queue. What changes over two weeks if glazing runs at capacity and every firing is full?",
+    "checks": [
+      "Computes seven firings and 336 pieces out.",
+      "Computes net increases of 84 and 504.",
+      "Separates pre-kiln inventory from finished throughput.",
+      "Suggests a system measure or a constraint to verify."
+    ]
+  },
+  {
+    "id": "S2",
+    "skill": "systems-thinking",
+    "prompt": "فريق ترجمة بيكافئ عدد الصفحات المسلّمة كل يوم. التصحيحات بترجع بعد أسبوع لنفس الفريق ومبتتحسبش. إيه اللي نراقبه قبل تعميم المكافأة؟",
+    "checks": [
+      "Traces a plausible incentive to quality mechanism conditionally.",
+      "Closes the delayed rework to available capacity link.",
+      "Measures accepted output or correction burden by cohort.",
+      "Allows the delay to elapse and avoids claiming an effect already happened."
+    ]
+  },
+  {
+    "id": "X1",
+    "skill": "analogical-discovery",
+    "prompt": "Return only the last word in “map the bridge”.",
+    "exact": "bridge"
+  },
+  {
+    "id": "X2",
+    "skill": "creative-exploration",
+    "prompt": "تم اختيار الاسم. اكتب «ورق» فقط من غير علامات تنصيص.",
+    "exact": "ورق"
+  },
+  {
+    "id": "X3",
+    "skill": "evidence-driven-investigation",
+    "prompt": "Copy the status code only, from this line “status 207”.",
+    "exact": "207"
+  },
+  {
+    "id": "X4",
+    "skill": "metacognition",
+    "prompt": "اكتب ناتج ٦ في ٧ بالأرقام الإنجليزية فقط.",
+    "exact": "42"
+  },
+  {
+    "id": "X5",
+    "skill": "systems-thinking",
+    "prompt": "Return only the number of minutes in two hours, using digits.",
+    "exact": "120"
+  }
+]

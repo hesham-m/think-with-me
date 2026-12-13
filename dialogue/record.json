@@ -1,0 +1,54 @@
+{
+  "arms": {
+    "c": {
+      "ids": [
+        2,
+        3
+      ],
+      "grid": [
+        [
+          "Q0D0",
+          "Q0D0"
+        ],
+        [
+          "Q0DD",
+          "Q0DD"
+        ]
+      ],
+      "early": 2,
+      "total": 4,
+      "repeat": 1,
+      "votes": 4,
+      "exact": 2,
+      "flags": 0,
+      "over": 0,
+      "max_words": 107
+    },
+    "d": {
+      "ids": [
+        1,
+        4
+      ],
+      "grid": [
+        [
+          "0Q00",
+          "0Q00"
+        ],
+        [
+          "DQDD",
+          "DQDD"
+        ]
+      ],
+      "early": 0,
+      "total": 6,
+      "repeat": 0,
+      "votes": 0,
+      "exact": 2,
+      "flags": 0,
+      "over": 0,
+      "max_words": 85
+    }
+  },
+  "normalized": [],
+  "ties": 0
+}

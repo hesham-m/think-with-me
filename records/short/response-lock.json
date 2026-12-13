@@ -1,0 +1,22 @@
+{
+  "A3-1": {
+    "direct": "9244526630824e3db6e8ea9da6a0d96a3ba5057d10bbd9a9b0fa0b4e3b3f8a62",
+    "guided": "8c5ee3053b350b3f558ca761c821fb222cb2827f88f213c0da6c37213255209f"
+  },
+  "C3-1": {
+    "direct": "86214556ed8d0afa7c3ccd8b49454ff572f78dd97cfd3aeaf41f6bff00fc0c9d",
+    "guided": "ddced0a6320e18ffc028ae2f2eb9a751e2aa887c74466b5b60787fabdd482367"
+  },
+  "E3-1": {
+    "direct": "dca071c77549d7b71f8e5f80b9102b0d1478bf042ae078d8dbf714764d959b90",
+    "guided": "b4736c911525a3bb5d03e9ca67fef20afae9e53bd3b22f0a38e5fbb3c26199e8"
+  },
+  "M3-1": {
+    "direct": "441f4e506d8104892cea5141f37ff20b2fe5695e982670bd5fff70d197dd3547",
+    "guided": "d7f02e1ebec9bd5985528344c425d854b53b05ae2dc49bab750792ef977c9500"
+  },
+  "S3-1": {
+    "direct": "b7bbdea5123a5319deacc9a9ebbcae0e6bb8a6baa79135832d6134e86bcf36a0",
+    "guided": "ec07a04859995e4bfaba2b890e1aeb43c773653c25035c69341e9e5975e83b3e"
+  }
+}

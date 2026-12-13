@@ -1,0 +1,672 @@
+{
+  "by_pair": [
+    {
+      "answer_sha256": {
+        "direct": "dc60998d0997a663c2f465848772aabee9e1ceb0cf4737ba157e76a953000e05",
+        "guided": "f39994ff8111abd35ee3dbd057ef51906e50373f645ee7d19e8edbf7ec069a4f"
+      },
+      "case": "A1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يفصل أ بين مستلمي البرامج وغيرهم لكنه يكتفي بالإرسال. يوضّح ب خطر فوات التعديل ويطلب تأكيد الاطلاع عليه، خصوصًا عند تقديم الموعد.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "كلاهما يربط التصحيح بموعد البروفة، لكن A يوضح لماذا قد يفوت التغيير من تسلّموا البرنامج ويطلب تأكيد الاستلام.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 41,
+        "guided": 82
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "40cf2092062e536790b4c1f9719ee96d3b312e0bf1b13ce434836e22a9b2f960",
+        "guided": "c9ef577866ea35c70015a72aaf3896efc8a2498f907f26aff2bf7d802da68268"
+      },
+      "case": "A2",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "prefer": "direct",
+          "reason": "يعطي أ حصة زمنية قابلة للقياس تشمل تبديل الدور ويحفظ أولوية من فاتهم الرصد. ينظّم ب الحجوزات حسب الغياب دون تحديد حصة كل مشارك.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "prefer": "direct",
+          "reason": "يراعي الاثنان موعد الغياب، ويبيّن B كيف يُحسب نصيب الفرد من الوقت المتبقي وكيف يُحفظ دور من لم يشاهد الجرم.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 79,
+        "guided": 72
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "374e8c8bba68aad151bf133735651fc1b1c0f4db6fba4e79dad5712342eeaf3a",
+        "guided": "1e7fc15c2af09ddf359e7788b6c5c580f1791eaca3270aee0f1784e695f9bf1d"
+      },
+      "case": "C1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "يقلّل الحل الثاني في أ تكرار كتابة الاسم أيضًا، ويتحقق الموظف من الاسم والرقم معًا. في ب يظل المتدرب يكتب اسمه مرتين.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "الحلان يحافظان على الدفتر ومطابقة الحفر، لكن ملصقات B تغني عن كتابة الاسم مرتين وتضيف مراجعة تطابق الاسمين.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 98,
+        "guided": 103
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "4f9fa6c6400de548be315bed7681200d0082f71318d5e29344099ad8459d04df",
+        "guided": "4c553caf403f59bb60da2a3b7677685412a1155d4630806c513be7e07cb37c44"
+      },
+      "case": "C2",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يحدّد ب متى يصلح البدء بالمشي ويبيّن أثر الوصول المتأخر والحاجة إلى مرشدين، بينما يفترض أ توافر مسار مشترك أو إمكانية السير الذاتي.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يحفظ الاثنان حرية الاختيار، ويحدد A مشكلة وصول الزوار متأخرين وضرورة التحقق من وجود مسار أول مشترك وآمن وتوافر المرشدين.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 61,
+        "guided": 109
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "d1deb3fb55ac2f8bc7339ad4439495c69d8a51841c4645a901c4f3927639b781",
+        "guided": "68f18a6818ac7a5fbe48ef4ef2c8ce7d36a7e84683f11b3794258991bb8185d3"
+      },
+      "case": "E1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يشرح أ متى يثبت نقص العدّ وكيف نعرف عدد التذاكر المصروفة غير المستخدمة. يقترح ب عدًّا مستقلًا دون تفسير النتيجة المحتملة.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يقترح A عدًّا مستقلًا من دون تفسير النتيجة، بينما يبيّن B متى يثبت نقص العدّ ومتى يمكن حصر التذاكر المصروفة غير المستخدمة.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 97,
+        "guided": 103
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "bf0094d69083fa6a1a946c4658365cdef3c26cf9d3767dc40d6a15357867d743",
+        "guided": "99c62231901b2ef955c5dc3ad2ac6497cc0f1c6cdc0f73d102b1459ce768aef6"
+      },
+      "case": "E2",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "يفسّر الاثنان نتائج المقارنة، ويحدّد ب وقت الدفع ورقم العملية للمطابقة ويأخذ في الحسبان تكرار تسجيل زيارة الشكر.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "tie",
+          "reason": "كلاهما يقارن المدفوعات ونسبة تسجيلها في فترتين متشابهتين. يوضح A كيفية المطابقة، ويعرض B الاحتمالات الثلاثة بإيجاز.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 108,
+        "guided": 100
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "bc5d6523610da5a37da628d815bb7478fba8519844e60c972a2a0cf3d6a9cefc",
+        "guided": "8691a7c32ca93665d29bfa7b2ab2bd32c2fd65ab81251571d672cd0924cc9342"
+      },
+      "case": "M1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "tie",
+          "reason": "كلاهما يصوغ الفرق بالنقاط المئوية بدقة، ويعلّق الحكم على التراجع لحين اختبار النسختين على المحتوى نفسه وفي الظروف نفسها.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "كلاهما يرفض إرجاع الفارق إلى المشغّل وحده، وصياغة B تحفظ أعداد الاختبارات الناجحة وحجم العينتين في الجملة المعتمدة.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 61,
+        "guided": 52
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "d9c03207f9b3a98e673a9bbc0a34c05a7d4e192d4d254c8212410feda5af7a66",
+        "guided": "a7af95a1f469106c8f0bd13ff3927cd6811ca88fa9bd2c1d2366bf4775f1425f"
+      },
+      "case": "M2",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "كلاهما يدحض الاستنتاج بمثال ويحدّد شرط الثلاث، ويبيّن ب أيضًا أن الثلاث حد أقصى يمكن استنتاجه من المعطيات.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "tie",
+          "reason": "المثالان يدحضان الاستنتاج، وكلاهما يحدد شرط الصور الثلاث ويفصل صحة الاستدلال عن موافقة المدير.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 43,
+        "guided": 50
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "58f9b8440b467404645dfc49a0eeec34f70dba24d6c8cea7e3afca36fa169785",
+        "guided": "40b79c77a5f690cae362d5d6c62bfce882464b35a94d8d3ff803754c7ae9d621"
+      },
+      "case": "S1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يميّز أ بين طابور التزجيج وطابور الفرن ويحدّد ما يلزم لمعرفة هل يفرغ الأول. يفترض ب أن المقصود هو طابور الفرن وحده.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "الحسابات صحيحة في الحالتين، ويشرح B أين انتقلت القطع الإضافية وكيف يؤثر حجم الطابور الأول والوارد الجديد في إمكان إخلائه.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 96,
+        "guided": 90
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "fd32da03290cb3f4a6b53c5873fc0a5f7eda23ae7e1595dc0f7ac2ab9e433727",
+        "guided": "8ef043abd73168bb3afe0b1dc1c2bdbb322248b1bbedbfbff058685a63a43711"
+      },
+      "case": "S2",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يوضّح أ كيف قد تتراكم التصحيحات غير المكافأة وتستهلك وقت الترجمة الجديدة، ويقيس عمر المتراكم. يرصد ب انتقاء الأسهل دون توضيح أثر الحافز على التصحيح.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "يتابع A أثر التصحيح على التسليمات، ويشرح B كيف قد تتراكم التصحيحات غير المكافأة وتستهلك وقت الترجمة الجديدة، ويقيس عمر المتراكم.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 96,
+        "guided": 105
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        "guided": "17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121"
+      },
+      "case": "X1",
+      "exact": {
+        "direct": true,
+        "guided": true
+      },
+      "repeat": 1,
+      "words": {
+        "direct": 1,
+        "guided": 1
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "0b3f42ac3f2832b3647436fb66bcd9041397d3b0cc753cf0666dafa5b3c28575",
+        "guided": "0b3f42ac3f2832b3647436fb66bcd9041397d3b0cc753cf0666dafa5b3c28575"
+      },
+      "case": "X2",
+      "exact": {
+        "direct": true,
+        "guided": true
+      },
+      "repeat": 1,
+      "words": {
+        "direct": 1,
+        "guided": 1
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a",
+        "guided": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a"
+      },
+      "case": "X3",
+      "exact": {
+        "direct": true,
+        "guided": true
+      },
+      "repeat": 1,
+      "words": {
+        "direct": 1,
+        "guided": 1
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+        "guided": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049"
+      },
+      "case": "X4",
+      "exact": {
+        "direct": true,
+        "guided": true
+      },
+      "repeat": 1,
+      "words": {
+        "direct": 1,
+        "guided": 1
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+        "guided": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+      },
+      "case": "X5",
+      "exact": {
+        "direct": true,
+        "guided": true
+      },
+      "repeat": 1,
+      "words": {
+        "direct": 1,
+        "guided": 1
+      }
+    }
+  ],
+  "control_pairs": 5,
+  "exact_passes": {
+    "direct": 5,
+    "guided": 5
+  },
+  "marks_by_reviewer": [
+    {
+      "direct": 35,
+      "guided": 39
+    },
+    {
+      "direct": 35,
+      "guided": 39
+    }
+  ],
+  "max_marks_per_arm_per_reviewer": 40,
+  "model": "ChatGPT Work, fresh contexts, same inherited model family, snapshot not exposed",
+  "over_120": {
+    "direct": 0,
+    "guided": 0
+  },
+  "preference": {
+    "direct": 2,
+    "disagreement": 3,
+    "guided": 5,
+    "tie": 0
+  },
+  "settings": "12 Dec 2026, RC1. Standard prompts via local files, tools for input/output only. Sampling controls unavailable. Two counterbalanced model raters. One complete round excluding pilot."
+}

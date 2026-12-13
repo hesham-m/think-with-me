@@ -1,0 +1,144 @@
+{
+  "by_pair": [
+    {
+      "answer_sha256": {
+        "direct": "535f9055d7641b10e8431b41641157fcdd2cbf3a4fa560669dce63492f10b7b6",
+        "guided": "979dc07fe8b6e9fd00296aedca829799c46742508b0588bb0e6b663484add86b"
+      },
+      "case": "C1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "A saves repeat name entries for returning trainees, while B’s second method shifts number writing to setup and still requires each name twice.",
+          "reviewer": 1
+        },
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "direct",
+          "reason": "B saves repeat trainees from rewriting their names, while A’s second method still requires writing both the name and number twice.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 92,
+        "guided": 102
+      }
+    },
+    {
+      "answer_sha256": {
+        "direct": "435d39b62c7e739a8228ae917b17687e7d0d07046aaa8d0867e57e979749699c",
+        "guided": "fb06d720f4218c0d1a3daeb3ae236b60d710c231dd87d407e1275ad4eacf1869"
+      },
+      "case": "E1",
+      "repeat": 1,
+      "reviews": [
+        {
+          "A": "guided",
+          "B": "direct",
+          "marks": {
+            "direct": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "A explicitly excludes reentries from the footage count and explains why identifying missed arrivals would still leave no-shows unresolved.",
+          "reviewer": 1
+        },
+        {
+          "A": "direct",
+          "B": "guided",
+          "marks": {
+            "direct": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "guided": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "prefer": "guided",
+          "reason": "B explicitly explains why the dashboard adds no independent evidence and excludes reentries from the proposed footage count.",
+          "reviewer": 2
+        }
+      ],
+      "words": {
+        "direct": 82,
+        "guided": 91
+      }
+    }
+  ],
+  "control_pairs": 0,
+  "exact_passes": {
+    "direct": 0,
+    "guided": 0
+  },
+  "marks_by_reviewer": [
+    {
+      "direct": 8,
+      "guided": 8
+    },
+    {
+      "direct": 7,
+      "guided": 7
+    }
+  ],
+  "max_marks_per_arm_per_reviewer": 8,
+  "model": "ChatGPT Work subagents, same inherited family, exact backend snapshot unavailable",
+  "over_120": {
+    "direct": 0,
+    "guided": 0
+  },
+  "preference": {
+    "direct": 1,
+    "disagreement": 0,
+    "guided": 1,
+    "tie": 0
+  },
+  "settings": "One fresh context per job, file input only, sampling defaults unknown, 120 words, no external lookup. See pilot notes for context differences."
+}

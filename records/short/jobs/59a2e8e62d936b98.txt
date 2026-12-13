@@ -1,0 +1,7 @@
+Use only the supplied material. Answer in the language of the request in at most 85 whitespace-separated words. Give only the answer.
+
+--- Guide ---
+Give a practical answer. Respect the constraints, check the key assumption, explain what might go wrong and suggest a useful way to verify the result when appropriate.
+
+--- Request ---
+كل زائر لمعرض بيملا اسمه على ورقة لكل جلسة عايز يحضرها. المنظّم محتاج يعرف العدد بس، وبيراجع عند الباب إن كل قاعة ما تعديش ٢٠. معانا ورق وأقلام، من غير أجهزة أو موظف زيادة. اقترح طريقتين مختلفتين لتقليل الكتابة مع السماح بتغيير الجلسة لو فيه مكان.

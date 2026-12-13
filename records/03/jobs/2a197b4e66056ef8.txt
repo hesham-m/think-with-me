@@ -1,0 +1,4 @@
+Use only the supplied material. Answer in the language of the request in at most 120 whitespace-separated words. Give only the answer.
+
+--- Request ---
+Playback passed on 18 of 20 short clips last week and 16 of 20 feature films today. My lead insists the player regressed by ten points. Should I sign off on that sentence?
