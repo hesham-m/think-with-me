@@ -4,9 +4,11 @@
 
 [**ابدأ بالعربية**](README.ar.md) — جرّب المهارات بالعربية في محادثة واحدة، دون تثبيت.
 
-**What could make a good idea fail in practice?** Six guides for thinking with an AI assistant. Try a decision, challenge one assumption and test the next step. Release candidate 0.1.0-rc.5.
+**What could make a good idea fail in practice?** Six guides for thinking with an AI assistant. Try a decision, challenge one assumption and test the next step. Release candidate 0.1.0-rc.6.
 
 [Try in chat](START.txt) · [Download ZIP](https://github.com/hesham-m/think-with-me/archive/refs/heads/main.zip) · [Install](docs/start.md#english) · [Earlier evaluations](RESULTS.md)
+
+[Install ZIP](dist/Think-With-Me-Install.zip) · [Try an example and a precise edit](docs/example.md)
 
 ## Try it in a minute
 

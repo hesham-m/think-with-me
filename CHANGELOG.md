@@ -1,5 +1,9 @@
 # Changes
 
+## 0.1.0-rc.6
+
+Dialogue and creative exploration now distinguish examples from requirements and preserve responsibility on follow-up. Both starter languages include this guidance. No change to routing names. [Manual check](docs/example.md).
+
 ## 0.1.0-rc.5 · review candidate
 
 - Six stable ct- names. Update a shared instruction once or replace the project rule. The conversation content is unchanged. See [setup](docs/start.md).
