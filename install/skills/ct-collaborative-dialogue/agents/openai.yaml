@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Collaborative Dialogue",
+    "short_description": "Use Collaborative Dialogue for relevant questions",
+    "default_prompt": "Help me use Collaborative Dialogue to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}

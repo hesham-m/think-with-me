@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Systems Thinking",
+    "short_description": "Use Systems Thinking for relevant questions",
+    "default_prompt": "Help me use Systems Thinking to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}

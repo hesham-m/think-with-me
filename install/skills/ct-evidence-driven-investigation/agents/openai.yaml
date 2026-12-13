@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Evidence Driven Investigation",
+    "short_description": "Use Evidence Driven Investigation for relevant questions",
+    "default_prompt": "Help me use Evidence Driven Investigation to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}

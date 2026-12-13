@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Metacognition",
+    "short_description": "Use Metacognition for relevant questions",
+    "default_prompt": "Help me use Metacognition to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}

@@ -1,37 +1,44 @@
 # Cognitive Toolkit
 
-**Five ways to work through a decision with an AI assistant, plus a way to test whether they help.**
+[**العربية**](README.ar.md)　·　[**English**](README.md)
 
-[العربية](README.ar.md) · [Try a case](docs/walkthrough.md) · [Compare answers](evals/README.md) · [Pilot results](evals/pilot/README.md) · [Platform guide](docs/platforms.md)
+[**ابدأ بالعربي**](README.ar.md) — جرّب سؤالًا حقيقيًا وشوف إيه اللي ممكن يغيّر قرارك.
 
-A shorter form can mean a longer queue for the person who processes it. A dashboard and a counter can agree because one copies the other. These are small details that change a recommendation. This project turns them into explicit questions an assistant can use and a reviewer can check.
+**What could make a good idea fail in practice?** Six guides for thinking with an AI assistant. Try a decision, challenge one assumption and test the next step. Release candidate 0.1.0-rc.5.
 
-**Status** · Public edition 0.1.0-rc.3, derived from 1.5.0. Experimental. The [full record](RESULTS.md) covers all 15 cases across three rounds. On the 30 open comparisons, both automated reviewers preferred the guide 19 times and the direct answer 3 times. They tied twice and disagreed 6 times. Repeated prompts and same-family judgments limit generalization.
-
-**Try two ways to evaluate the toolkit**
-
-- Download [the Arabic conversation demo](docs/continue.ar.html) and open it locally. Pick a reply before and after a follow-up, then reveal the instructions. These examples compare two short prompts separately from the five guides.
-- [Design a counterexample](workshop/README.md) for a broken print queue or mixing desk. The scorer runs your JSON against 18 deliberately flawed implementations. All six recorded suites found every fault, including the unguided runs.
-
-[Run a four-turn dialogue exercise](dialogue/README.md) about a neighborhood book exchange. Compare when an issue first surfaces with what the final decision covers. The optional prompt is separate from the five guides.
+[Try in chat](START.txt) · [Download ZIP](https://github.com/hesham-m/cognitive-toolkit/archive/refs/heads/main.zip) · [Install](docs/start.md#english) · [Earlier evaluations](RESULTS.md)
 
 ## Try it in a minute
 
-Open [Evidence-Driven Investigation](skills/evidence-driven-investigation/SKILL.md). Paste the guide into a fresh chat with this request, or copy its directory into a compatible host.
+1. Copy [the conversation prompt](START.txt) into a fresh chat, followed by your idea. Start with this example if you like.
 
-> Our ticket counter and dashboard both say 192 of 240 attended. The dashboard imports the count nightly. What can I safely tell the organizer?
+> Our neighbors want a book exchange on Friday. Lots of people liked the idea. Should we make it weekly?
 
-Look for one observation counted twice, an explanation of what 240 measures, and a check that could change the answer. Try the same request in a separate chat without the guide. If both responses help equally, the extra context may not be worth it.
+2. Check whether the response separates interest from a completed handoff. Look for a small test and a decision that changes with the result.
+3. Continue in the same chat.
+
+> The library can open for two hours, but nobody can hold the books. What should we change?
+
+A useful answer might pair people with overlapping pickup times before either travels. Compare with a separate chat without the prompt. Which answer actually changes your plan?
+
+**For repeated use**, see the [setup guide](docs/start.md). Manual use applies to the current conversation. Automatic selection depends on your host. Use fictional or authorized examples only.
+
+Prefer a copy button? Unzip the project and open `START.en.html` for English or `START.html` for Arabic. Type your own question and copy the combined prompt. The page runs offline. Paste it into the assistant you choose.
+
+## What is included
+
+The install folder contains the five methods and the new collaborative dialogue entry. Earlier evaluations describe previous versions. No general improvement or universal automatic activation is claimed.
 
 ## Pick the question that is still open
 
 | When you need to know… | Guide | Visible result |
 |---|---|---|
-| What could transfer from another field? | [Analogical Discovery](skills/analogical-discovery/SKILL.md) | A mechanism, a broken assumption and a test |
-| What else could change the experience? | [Creative Exploration](skills/creative-exploration/SKILL.md) | Different ways to act and who takes on the work |
-| Which explanation fits? | [Evidence-Driven Investigation](skills/evidence-driven-investigation/SKILL.md) | An observation that separates competing causes |
-| Where will the problem move? | [Systems Thinking](skills/systems-thinking/SKILL.md) | A dependency, delay or bottleneck and a system outcome |
-| Does the conclusion follow? | [Metacognition](skills/metacognition/SKILL.md) | A check that could uphold or narrow the conclusion |
+| Should we commit? | [Collaborative Dialogue](install/skills/ct-collaborative-dialogue/SKILL.md) | A small trial and a reason to change course |
+| What could transfer from another field? | [Analogical Discovery](install/skills/ct-analogical-discovery/SKILL.md) | A mechanism, a broken assumption and a test |
+| What else could change the experience? | [Creative Exploration](install/skills/ct-creative-exploration/SKILL.md) | Different ways to act and who takes on the work |
+| Which explanation fits? | [Evidence-Driven Investigation](install/skills/ct-evidence-driven-investigation/SKILL.md) | An observation that separates competing causes |
+| Where will the problem move? | [Systems Thinking](install/skills/ct-systems-thinking/SKILL.md) | A dependency, delay or bottleneck and a system outcome |
+| Does the conclusion follow? | [Metacognition](install/skills/ct-metacognition/SKILL.md) | A check that could uphold or narrow the conclusion |
 
 Use one guide at a time. For exact edits or settled decisions, go directly to the task. Each folder contains a text guide, one worked example and a short reading note. No plugin account, custom server or mandatory workflow.
 

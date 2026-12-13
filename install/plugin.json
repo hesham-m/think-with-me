@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Cognitive Toolkit contributors"
+  },
+  "description": "Explore ideas and make decisions in Arabic or English. Check assumptions, evidence, feasibility and hidden costs before committing.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/logo.svg",
+        "defaultPrompt": "فكّر معايا في الفكرة دي واختبر افتراضاتها قبل التنفيذ.",
+        "developerName": "Cognitive Toolkit contributors",
+        "displayName": "Cognitive Toolkit",
+        "logo": "./assets/logo.svg",
+        "longDescription": "Explore ideas and make decisions in Arabic or English. Check assumptions, evidence, feasibility and hidden costs before committing.",
+        "shortDescription": "Think through real decisions"
+      }
+    }
+  },
+  "name": "cognitive-toolkit",
+  "version": "0.1.0-rc.5"
+}

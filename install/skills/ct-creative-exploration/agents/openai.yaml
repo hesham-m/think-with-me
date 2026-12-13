@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Creative Exploration",
+    "short_description": "Use Creative Exploration for relevant questions",
+    "default_prompt": "Help me use Creative Exploration to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}

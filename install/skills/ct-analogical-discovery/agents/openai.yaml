@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Analogical Discovery",
+    "short_description": "Use Analogical Discovery for relevant questions",
+    "default_prompt": "Help me use Analogical Discovery to test my next decision."
+  },
+  "policy": {
+    "allow_implicit_invocation": true
+  }
+}
