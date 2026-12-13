@@ -2,7 +2,7 @@
 
 [**العربية**](README.ar.md)　·　[**English**](README.md)
 
-[**ابدأ بالعربي**](README.ar.md) — جرّب سؤالًا حقيقيًا وشوف إيه اللي ممكن يغيّر قرارك.
+[**ابدأ بالعربية**](README.ar.md) — جرّب المهارات بالعربية في محادثة واحدة، دون تثبيت.
 
 **What could make a good idea fail in practice?** Six guides for thinking with an AI assistant. Try a decision, challenge one assumption and test the next step. Release candidate 0.1.0-rc.5.
 

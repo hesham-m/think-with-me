@@ -33,7 +33,7 @@ class ReleaseTest(unittest.TestCase):
     def test_project_rule(self):
         rule = read(ROOT / 'PROJECT-RULE.txt').strip()
         self.assertIn(ENTRY, rule)
-        self.assertIn(rule, read(ROOT / 'START.html'))
+        self.assertIn(rule, read(ROOT / 'START.en.html'))
         self.assertIn('Skip literal requests', rule)
 
     def test_stable_names(self):
